@@ -1,8 +1,8 @@
-# Ark-Bench Design and Task Specification
+# ArkBench Design and Task Specification
 
 ## Objective
 
-Ark-Bench is a small, controlled, and educational benchmark for evaluating
+ArkBench is a small, controlled, and educational benchmark for evaluating
 coding agents on software maintenance and evolution tasks.
 
 Its goal is not to reproduce the complexity of large repositories, but to
@@ -21,7 +21,7 @@ code, extensive business rules, or complex infrastructure.
 
 ## Principle of Didactic Simplicity
 
-All Ark-Bench code should be simple, readable, and easy to understand.
+All ArkBench code should be simple, readable, and easy to understand.
 
 The benchmark follows these guidelines:
 
@@ -52,7 +52,7 @@ items, and orders are represented with simple Python dictionaries.
 
 ## Composition
 
-Ark-Bench contains 10 tasks:
+ArkBench contains 10 tasks:
 
 | ID | Category | Task | Complexity |
 |---|---|---|---|
