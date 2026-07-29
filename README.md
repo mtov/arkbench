@@ -1,6 +1,6 @@
-# Ark-Bench
+# ArkBench
 
-Ark-Bench is a small, controlled, and didactic benchmark for evaluating coding
+ArkBench is a small, controlled, and didactic benchmark for evaluating coding
 agents on software maintenance and evolution tasks.
 
 The benchmark contains 10 independent Python tasks:
@@ -15,7 +15,7 @@ standard library and `pytest`, and avoid accidental complexity.
 ## Repository Structure
 
 ```text
-ark-bench/
+arkbench/
 ├── DESIGN.md
 ├── README.md
 ├── requirements.txt
@@ -68,6 +68,6 @@ their structural checks.
 
 ## Design Principle
 
-Ark-Bench evaluates whether an agent can locate, understand, modify, and
+ArkBench evaluates whether an agent can locate, understand, modify, and
 validate small codebases. Difficulty should come from the maintenance task,
 not from obscure code, infrastructure, or complicated business rules.
