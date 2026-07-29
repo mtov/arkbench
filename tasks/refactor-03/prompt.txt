@@ -1,0 +1,5 @@
+The public function find_products searches only by product name, so its
+current name is ambiguous.
+
+Rename it to find_products_by_name and update all imports, calls, and tests.
+The old function name must be removed.

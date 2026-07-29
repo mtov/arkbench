@@ -1,0 +1,9 @@
+{
+  "id": "feature-02",
+  "title": "Sort by price",
+  "category": "feature",
+  "complexity": "low-medium",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

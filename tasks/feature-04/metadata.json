@@ -1,0 +1,9 @@
+{
+  "id": "feature-04",
+  "title": "Sales by category",
+  "category": "feature",
+  "complexity": "medium",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "feature-01",
+  "title": "Filter by price range",
+  "category": "feature",
+  "complexity": "low-medium",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

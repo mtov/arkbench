@@ -1,0 +1,8 @@
+Add a sales summary grouped by product category.
+
+Implement group_sales_by_category in reports.py. Return a dictionary that maps
+each category to the sum of unit_price multiplied by quantity for all matching
+items.
+
+Use Decimal values, return an empty dictionary when there are no orders, and
+do not modify the input data.

@@ -1,0 +1,5 @@
+Add a function named sort_products_by_price that returns products ordered by
+price.
+
+Sort in ascending order by default. When descending=True, return the most
+expensive products first. Do not modify the input list.

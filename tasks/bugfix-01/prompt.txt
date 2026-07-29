@@ -1,0 +1,7 @@
+Catalog pagination reports an extra page when the number of products is an
+exact multiple of the page size.
+
+For example, a catalog with 20 products and a page size of 10 should contain
+two pages, but the current implementation reports three.
+
+Fix the pagination behavior without changing the public function signatures.

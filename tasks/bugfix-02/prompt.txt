@@ -1,0 +1,7 @@
+Orders must not be created without a customer or without items.
+
+The current implementation accepts some empty orders and may raise unrelated
+exceptions when required data is missing.
+
+Update the validation so that these invalid orders raise ValueError. Preserve
+the behavior of valid orders.

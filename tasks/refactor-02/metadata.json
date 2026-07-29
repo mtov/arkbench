@@ -1,0 +1,9 @@
+{
+  "id": "refactor-02",
+  "title": "Move format_price",
+  "category": "refactoring",
+  "complexity": "low-medium",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

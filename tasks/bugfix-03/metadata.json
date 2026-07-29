@@ -1,0 +1,9 @@
+{
+  "id": "bugfix-03",
+  "title": "Discount threshold",
+  "category": "bug_fix",
+  "complexity": "low-medium",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

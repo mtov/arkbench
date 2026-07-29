@@ -1,0 +1,9 @@
+{
+  "id": "feature-03",
+  "title": "Export orders as CSV",
+  "category": "feature",
+  "complexity": "medium",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

@@ -1,0 +1,6 @@
+The format_price function is currently defined in pricing.py, although it is
+used only to format values for display.
+
+Move format_price to formatting.py and update all imports and usages. The
+function must no longer be defined in pricing.py, and its behavior must remain
+unchanged.

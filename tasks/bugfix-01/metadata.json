@@ -1,0 +1,9 @@
+{
+  "id": "bugfix-01",
+  "title": "Catalog pagination",
+  "category": "bug_fix",
+  "complexity": "low-medium",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

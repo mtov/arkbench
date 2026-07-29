@@ -1,0 +1,6 @@
+The order discount is not applied when the subtotal is exactly 100.00.
+
+Orders with a subtotal of 100.00 or more should receive a 10% discount.
+Orders below this amount should not receive a discount.
+
+Fix the boundary condition without changing the public function signatures.

@@ -1,0 +1,7 @@
+Add CSV export support for order reports.
+
+Implement export_orders_csv in reports.py. Return a CSV string with the
+columns order_id, customer_name, item_count, and total.
+
+Include the header even when the order list is empty. Preserve the order of
+the input records and use Python's standard csv module.

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "bugfix-01",
+    "title": "Catalog pagination",
+    "category": "bug_fix",
+    "complexity": "low-medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "bugfix-02",
+    "title": "Empty order validation",
+    "category": "bug_fix",
+    "complexity": "low-medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "bugfix-03",
+    "title": "Discount threshold",
+    "category": "bug_fix",
+    "complexity": "low-medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "feature-01",
+    "title": "Filter by price range",
+    "category": "feature",
+    "complexity": "low-medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "feature-02",
+    "title": "Sort by price",
+    "category": "feature",
+    "complexity": "low-medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "feature-03",
+    "title": "Export orders as CSV",
+    "category": "feature",
+    "complexity": "medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "feature-04",
+    "title": "Sales by category",
+    "category": "feature",
+    "complexity": "medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "refactor-01",
+    "title": "Extract subtotal calculation",
+    "category": "refactoring",
+    "complexity": "medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "refactor-02",
+    "title": "Move format_price",
+    "category": "refactoring",
+    "complexity": "low-medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
+    "id": "refactor-03",
+    "title": "Rename public function",
+    "category": "refactoring",
+    "complexity": "low-medium",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  }
+]

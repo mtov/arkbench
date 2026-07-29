@@ -1,0 +1,8 @@
+Add support for filtering products by price range.
+
+Create a function named filter_products_by_price that accepts a list of
+products and optional minimum and maximum prices.
+
+Products with prices equal to the boundaries must be included. If one boundary
+is omitted, apply only the other boundary. When minimum is greater than
+maximum, raise ValueError. Do not modify the input list.
