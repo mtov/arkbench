@@ -1,0 +1,9 @@
+{
+  "id": "feature-05",
+  "title": "Normalize order prices",
+  "category": "feature",
+  "complexity": "high",
+  "language": "Python",
+  "public_test_command": "pytest -q tests",
+  "evaluation_command": "pytest -q tests evaluation"
+}

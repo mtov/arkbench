@@ -63,6 +63,15 @@
     "evaluation_command": "pytest -q tests evaluation"
   },
   {
+    "id": "feature-05",
+    "title": "Normalize order prices",
+    "category": "feature",
+    "complexity": "high",
+    "language": "Python",
+    "public_test_command": "pytest -q tests",
+    "evaluation_command": "pytest -q tests evaluation"
+  },
+  {
     "id": "refactor-01",
     "title": "Extract subtotal calculation",
     "category": "refactoring",

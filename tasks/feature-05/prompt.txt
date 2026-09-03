@@ -1,0 +1,6 @@
+Orders must accept item prices represented as Decimal, int, float, or decimal
+strings. Normalize accepted prices to Decimal with two decimal places, using
+ROUND_HALF_UP, before subtotal calculations.
+
+Invalid or negative prices must raise ValueError. Do not modify the input
+orders or items, and preserve the existing report behavior.
